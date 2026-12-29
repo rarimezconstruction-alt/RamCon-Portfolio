@@ -675,9 +675,14 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round
     gap: 22px;
     padding: 100px 32px 32px;
     background: var(--white);
-    box-shadow: -10px 0 30px rgba(0,0,0,.1);
     transform: translateX(100%);
-    transition: transform 0.4s var(--ease);
+    visibility: hidden; /* no shadow strip / no tabbing into the closed menu */
+    transition: transform 0.4s var(--ease), visibility 0s 0.4s, box-shadow 0.4s;
+  }
+  .header.menu-open .nav {
+    visibility: visible;
+    box-shadow: -10px 0 30px rgba(0,0,0,.12);
+    transition: transform 0.4s var(--ease), visibility 0s, box-shadow 0.4s;
   }
   .nav a:not(.btn),
   .header.is-scrolled .nav a:not(.btn) { color: var(--gray-700); font-size: 17px; }
@@ -690,9 +695,28 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round
   .header.menu-open .menu-btn span:nth-child(3) { top: 9px; transform: rotate(-45deg); }
 
   .section { padding: 72px 0; }
-  .blueprint { width: 110vw; right: -30vw; opacity: 0.25; }
-  .hero__grid { mask-image: none; -webkit-mask-image: none; opacity: 0.6; }
-  .hero__corner { display: none; }
+  /* hero: text on top, house drawing underneath (no overlap) */
+  .hero {
+    --draw-w: min(88vw, 520px);
+    min-height: auto;
+    align-items: flex-start;
+    padding: 120px 0 calc(var(--draw-w) * 0.82 + 64px);
+  }
+  .hero__content { padding-top: 0; }
+  .blueprint {
+    width: var(--draw-w);
+    top: auto;
+    bottom: 40px;
+    right: calc((100vw - var(--draw-w)) / 2);
+    translate: none;
+  }
+  .hero__grid { mask-image: none; -webkit-mask-image: none; opacity: 0.7; }
+  .hero__corner,
+  .hero__scroll { display: none; }
+
+  .contact__layout > *,
+  .contact__card > * { min-width: 0; }
+  .contact__card p { overflow-wrap: anywhere; }
   .about__grid,
   .mission__grid { grid-template-columns: 1fr; gap: 48px; }
   .about__badge { right: 16px; }
@@ -700,12 +724,61 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round
 }
 
 @media (max-width: 600px) {
-  .services__grid,
-  .projects__grid { grid-template-columns: 1fr; }
+  .container { padding-left: 20px; padding-right: 20px; }
+  .section { padding: 64px 0; }
+  .section-head { margin-bottom: 32px; }
+
+  .hero__title { font-size: 32px; }
+  .hero__text { font-size: 16px; margin-bottom: 28px; }
+  .hero__actions .btn { flex: 1; padding: 13px 16px; }
+
+  .about__grid { gap: 40px; }
   .stat__num { font-size: 28px; }
+
+  .services__grid { grid-template-columns: 1fr; gap: 14px; }
+  .service { padding: 26px 24px; }
+  .service__icon { width: 46px; height: 46px; margin-bottom: 16px; }
+
   .mission__card { padding: 32px 26px; }
-  .footer__grid { grid-template-columns: 1fr; }
-  .modal__info { flex-direction: column; align-items: flex-start; }
+
+  /* filters: one swipeable row */
+  .section-head--row { gap: 16px; }
+  .filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    width: calc(100% + 40px);
+    margin: 0 -20px;
+    padding: 2px 20px;
+    scrollbar-width: none;
+  }
+  .filters::-webkit-scrollbar { display: none; }
+  .filter { flex: none; }
+
+  /* projects: 2 per row */
+  .projects__grid { grid-template-columns: repeat(2, 1fr); column-gap: 14px; row-gap: 28px; }
+  .project__body { padding-top: 10px; }
+  .project__type { font-size: 10px; letter-spacing: 0.06em; }
+  .project__body h3 { font-size: 15px; }
+  .project__body p { font-size: 12.5px; line-height: 1.5; }
+  .project__overlay { display: none; }
+
+  .cta { padding: 48px 0; }
+  .cta .btn { width: 100%; }
+
+  .contact__brand { padding: 36px 24px; }
+  .contact__brand video { max-width: 200px; }
+  .contact__card { padding: 20px; column-gap: 16px; }
+  .contact__card svg { width: 44px; height: 44px; padding: 10px; }
+
+  /* footer: links side by side */
+  .footer { padding-top: 56px; }
+  .footer__grid { grid-template-columns: 1fr 1fr; gap: 32px 20px; }
+  .footer__grid > :first-child,
+  .footer__grid > :last-child { grid-column: 1 / -1; }
+  .footer__bottom { flex-direction: column; }
+
+  .modal { padding: 12px; }
+  .modal__info { flex-direction: column; align-items: flex-start; padding: 18px 20px; }
 }
 
 /* ---------- 16. Reduced motion ---------- */
@@ -991,7 +1064,11 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round
   .calc__form { padding: 4px 20px; }
   .choices--3 { grid-template-columns: 1fr; }
   .choices--2 { grid-template-columns: 1fr 1fr; }
-  .area { flex-direction: column; align-items: stretch; }
+  .area { flex-direction: column; align-items: stretch; gap: 16px; }
+  .area input[type="range"] { flex: none; width: 100%; height: 4px; margin: 10px 0; }
+  .calc__result { padding: 28px 22px; }
+  .calc__step { padding: 20px 0; }
+  .choice > span { padding: 12px 14px; }
   .steps { grid-template-columns: 1fr; }
   .field-row { grid-template-columns: 1fr; gap: 0; }
   .inquiry__box { padding: 32px 22px; }
