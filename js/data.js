@@ -151,10 +151,10 @@ const FORMSPREE_ID = "xgaydnao";
    ========================================================= */
 const CALCULATOR = {
   // construction cost per sqm, by finish level
-  buildRate: { basic: 28000, standard: 38000, premium: 55000 },
+  buildRate: { basic: 28000, standard: 38000, premium: 55000, elegant: 75000 },
 
   // design fee per sqm, by finish level
-  designRate: { basic: 1200, standard: 1800, premium: 2500 },
+  designRate: { basic: 1200, standard: 1800, premium: 2500, elegant: 3200 },
 
   // commercial projects cost a bit more than residential
   typeFactor: { residential: 1, commercial: 1.15 },

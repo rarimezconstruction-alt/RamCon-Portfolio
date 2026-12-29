@@ -231,7 +231,7 @@ if (calcForm) {
   const labels = {
     type: { residential: "Residential", commercial: "Commercial" },
     service: { design: "Design Only", build: "Design & Build", renovation: "Renovation" },
-    finish: { basic: "Basic", standard: "Standard", premium: "Premium" },
+    finish: { basic: "Basic", standard: "Standard", premium: "Premium", elegant: "Elegant" },
   };
 
   function calculate() {
