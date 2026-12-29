@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ramirez Construction | Trusted to Build, Committed to Quality</title>
+  <meta name="description" content="Ramirez Construction is a full-service construction firm in Lipa City specializing in residential, commercial, institutional and infrastructure projects." />
+
+  <link rel="icon" type="image/png" href="images/logo-mark-black.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">
+        <img class="logo__mark" src="images/logo-mark-black.png" alt="Ramirez Construction logo" />
+        <span class="logo__text">Ramirez<small>Construction</small></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="is-active">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#contact">Contact</a>
+        <a href="#calculator" class="btn btn--dark nav__cta">Get a Quote</a>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <!-- Background design: blueprint grid + line drawing of a house -->
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <svg class="blueprint" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid meet">
+          <!-- ground -->
+          <path class="draw" style="--i:0" pathLength="1" d="M10 440 H630" />
+          <!-- roof slab -->
+          <path class="draw" style="--i:1" pathLength="1" d="M120 190 V176 H540 V190 Z" />
+          <!-- upper floor -->
+          <path class="draw" style="--i:2" pathLength="1" d="M150 190 V300 M510 190 V300" />
+          <!-- floor slab -->
+          <path class="draw" style="--i:3" pathLength="1" d="M70 300 V290 H540 V300 Z" />
+          <!-- lower floor walls -->
+          <path class="draw" style="--i:4" pathLength="1" d="M90 300 V440 M400 300 V440" />
+          <!-- carport column -->
+          <path class="draw" style="--i:5" pathLength="1" d="M520 300 V440" />
+          <!-- upper window -->
+          <path class="draw" style="--i:6" pathLength="1" d="M300 215 H480 V275 H300 Z M360 215 V275 M420 215 V275" />
+          <!-- upper small windows -->
+          <path class="draw" style="--i:7" pathLength="1" d="M180 215 H240 V275 H180 Z" />
+          <!-- vertical fins -->
+          <path class="draw" style="--i:8" pathLength="1" d="M258 200 V290 M270 200 V290 M282 200 V290" />
+          <!-- door -->
+          <path class="draw" style="--i:9" pathLength="1" d="M120 440 V350 H165 V440 M155 395 V403" />
+          <!-- lower glass wall -->
+          <path class="draw" style="--i:10" pathLength="1" d="M200 330 H380 V420 H200 Z M260 330 V420 M320 330 V420" />
+          <!-- steps -->
+          <path class="draw" style="--i:11" pathLength="1" d="M110 440 V450 H175 V440 M100 450 V460 H185 V450" />
+          <!-- hatch on wall -->
+          <path class="draw draw--thin" style="--i:12" pathLength="1" d="M400 320 L420 300 M400 345 L445 300 M400 370 L470 300 M400 395 L495 300 M400 420 L515 305 M410 440 L515 335 M435 440 L515 360 M460 440 L515 385 M485 440 L515 410" />
+
+          <!-- dimension lines -->
+          <g class="dim">
+            <path d="M120 140 H540 M120 132 V148 M540 132 V148" />
+            <text x="330" y="128" text-anchor="middle">12.40 M</text>
+            <path d="M40 176 V440 M32 176 H48 M32 440 H48" />
+            <text x="28" y="310" text-anchor="middle" transform="rotate(-90 28 310)">7.20 M</text>
+            <path d="M90 480 H400 M90 472 V488 M400 472 V488" />
+            <text x="245" y="500" text-anchor="middle">9.10 M</text>
+          </g>        </svg>
+        <span class="hero__corner hero__corner--tl"></span>
+        <span class="hero__corner hero__corner--br"></span>
+      </div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow anim" style="--d:.1s">Ramirez Construction · Lipa City</p>
+        <h1 class="hero__title anim" style="--d:.2s">Trusted to Build,<br />Committed to Quality</h1>
+        <p class="hero__text anim" style="--d:.35s">
+          A full-service construction firm for residential, commercial, institutional and infrastructure projects.
+        </p>
+        <div class="hero__actions anim" style="--d:.5s">
+          <a href="#projects" class="btn btn--dark">View Our Projects</a>
+          <a href="#contact" class="btn btn--outline-dark">Contact Us</a>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <img src="images/ramcon-office.jpg" alt="Ramirez Construction office" loading="lazy" />
+          <div class="about__badge">
+            <strong>2022–2026</strong>
+            <span>Project Portfolio</span>
+          </div>
+        </div>
+
+        <div class="about__content">
+          <p class="eyebrow reveal">About Us</p>
+          <h2 class="section-title reveal">Building strong foundations for every client</h2>
+          <p class="reveal">
+            Ramirez Construction is a full-service construction firm specializing in residential, commercial,
+            institutional, and infrastructure projects. With years of industry experience, the firm is known for
+            reliability, technical competence, and ethical practice.
+          </p>
+
+          <div class="stats reveal">
+            <div class="stat"><span class="stat__num" data-count="12">0</span><span class="stat__label">Projects Featured</span></div>
+            <div class="stat"><span class="stat__num" data-count="6">0</span><span class="stat__label">Services Offered</span></div>
+            <div class="stat"><span class="stat__num" data-count="5">0</span><span class="stat__label">Years of Projects</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section section--gray services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">What We Do</p>
+          <h2 class="section-title reveal">Services Offered</h2>
+        </div>
+        <div class="services__grid" id="servicesGrid">
+          <!-- filled from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MISSION / VISION ============ -->
+    <section class="section mission">
+      <div class="container mission__grid">
+        <article class="mission__card reveal">
+          <span class="mission__num">01</span>
+          <h3>Our Mission</h3>
+          <p>
+            To deliver high-quality, sustainable, and cost-effective construction solutions. We are committed to
+            exceeding client expectations through skilled craftsmanship, timely execution, and a culture of safety
+            and professionalism. Beyond building structures, we strive to empower individuals by providing fair
+            employment, supporting local talent, and contributing to the economic growth of the communities we serve.
+          </p>
+        </article>
+        <article class="mission__card reveal">
+          <span class="mission__num">02</span>
+          <h3>Our Vision</h3>
+          <p>
+            To be the leading name in construction, known for our integrity, innovation, and commitment to building
+            strong foundations—both in structures and in people’s lives—by creating opportunities and uplifting
+            communities through every project we undertake.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="eyebrow reveal">Our Projects</p>
+            <h2 class="section-title reveal">Featured Works</h2>
+          </div>
+          <div class="filters reveal" id="filters">
+            <button class="filter is-active" data-filter="all">All</button>
+            <button class="filter" data-filter="residential">Residential</button>
+            <button class="filter" data-filter="commercial">Commercial</button>
+            <button class="filter" data-filter="renovation">Renovation</button>
+          </div>
+        </div>
+
+        <div class="projects__grid" id="projectsGrid">
+          <!-- filled from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COST CALCULATOR ============ -->
+    <section class="section section--gray calc" id="calculator">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">Cost Calculator</p>
+          <h2 class="section-title reveal">Estimate Your Project</h2>
+          <p class="reveal">Choose your options below to get an instant cost estimate, then send it to us for a detailed quotation.</p>
+        </div>
+
+        <div class="calc__layout">
+          <!-- options -->
+          <form class="calc__form reveal" id="calcForm" onsubmit="return false">
+            <fieldset class="calc__step">
+              <legend><span>01</span> Project Type</legend>
+              <div class="choices choices--2">
+                <label class="choice"><input type="radio" name="type" value="residential" checked /><span><strong>Residential</strong><small>Houses, townhomes, apartments</small></span></label>
+                <label class="choice"><input type="radio" name="type" value="commercial" /><span><strong>Commercial</strong><small>Offices, shops, institutional</small></span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="calc__step">
+              <legend><span>02</span> Service</legend>
+              <div class="choices choices--3">
+                <label class="choice"><input type="radio" name="service" value="design" /><span><strong>Design Only</strong><small>Architectural plans</small></span></label>
+                <label class="choice"><input type="radio" name="service" value="build" checked /><span><strong>Design &amp; Build</strong><small>Plans + construction</small></span></label>
+                <label class="choice"><input type="radio" name="service" value="renovation" /><span><strong>Renovation</strong><small>Upgrade existing space</small></span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="calc__step">
+              <legend><span>03</span> Floor Area</legend>
+              <div class="area">
+                <input type="range" id="areaRange" />
+                <div class="area__input">
+                  <input type="number" id="areaNumber" inputmode="numeric" />
+                  <span>sqm</span>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="calc__step">
+              <legend><span>04</span> Number of Floors</legend>
+              <div class="choices choices--4">
+                <label class="choice choice--sm"><input type="radio" name="floors" value="1" /><span><strong>1</strong></span></label>
+                <label class="choice choice--sm"><input type="radio" name="floors" value="2" checked /><span><strong>2</strong></span></label>
+                <label class="choice choice--sm"><input type="radio" name="floors" value="3" /><span><strong>3</strong></span></label>
+                <label class="choice choice--sm"><input type="radio" name="floors" value="4" /><span><strong>4+</strong></span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="calc__step">
+              <legend><span>05</span> Finish Level</legend>
+              <div class="choices choices--3">
+                <label class="choice"><input type="radio" name="finish" value="basic" /><span><strong>Basic</strong><small>Practical, durable materials</small></span></label>
+                <label class="choice"><input type="radio" name="finish" value="standard" checked /><span><strong>Standard</strong><small>Quality finishes, modern fixtures</small></span></label>
+                <label class="choice"><input type="radio" name="finish" value="premium" /><span><strong>Premium</strong><small>High-end, custom details</small></span></label>
+              </div>
+            </fieldset>
+          </form>
+
+          <!-- result -->
+          <aside class="calc__result reveal">
+            <p class="calc__label">Estimated Cost</p>
+            <p class="calc__total" id="calcTotal">₱0</p>
+            <p class="calc__range" id="calcRange">₱0 – ₱0</p>
+
+            <dl class="calc__rows">
+              <div><dt>Design Fee</dt><dd id="calcDesign">₱0</dd></div>
+              <div><dt id="calcBuildLabel">Construction</dt><dd id="calcBuild">₱0</dd></div>
+              <div><dt>Cost per sqm</dt><dd id="calcPerSqm">₱0</dd></div>
+              <div><dt>Est. Timeline</dt><dd id="calcTime">—</dd></div>
+            </dl>
+
+            <button type="button" class="btn btn--light calc__send" id="calcSend">Send My Estimate →</button>
+            <p class="calc__note">This is a rough estimate only. Final cost depends on site conditions, design and materials, and will be confirmed in a formal quotation.</p>
+          </aside>
+        </div>
+
+        <!-- how it works -->
+        <ol class="steps">
+          <li class="reveal"><span>1</span><h4>Estimate</h4><p>Use the calculator to get an idea of your budget.</p></li>
+          <li class="reveal"><span>2</span><h4>Send</h4><p>Submit your estimate and our team will get in touch.</p></li>
+          <li class="reveal"><span>3</span><h4>Consult</h4><p>Meet with us to discuss your plans and receive a detailed quotation.</p></li>
+          <li class="reveal"><span>4</span><h4>Build</h4><p>Sign the contract and we start bringing your project to life.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta">
+      <div class="container cta__inner reveal">
+        <div>
+          <h2>Have a project in mind?</h2>
+          <p>Let’s talk about how we can build it together.</p>
+        </div>
+        <a href="#calculator" class="btn btn--light">Get a Free Estimate</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">Get in Touch</p>
+          <h2 class="section-title reveal">Contact Us</h2>
+        </div>
+
+        <div class="contact__layout">
+        <!-- Logo animation (plays when scrolled into view, click to replay) -->
+        <div class="contact__brand reveal" id="logoBox" title="Replay">
+          <video id="logoVideo" muted playsinline preload="auto">
+            <source src="videos/ramcon-logo.webm" type="video/webm" />
+            <source src="videos/ramcon-logo.mp4" type="video/mp4" />
+          </video>
+          <p class="contact__tagline">Trusted to Build, Committed to Quality</p>
+        </div>
+
+        <div class="contact__grid">
+          <div class="contact__card reveal">
+            <svg viewBox="0 0 24 24"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <h4>Office</h4>
+            <p>GRR Building, Brgy. 10<br />Lipa City, Batangas</p>
+          </div>
+          <a class="contact__card contact__card--link reveal" href="tel:+639544900797">
+            <svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+            <h4>Phone</h4>
+            <p>+63 954 490 0797</p>
+          </a>
+          <!-- clicking this opens the inquiry form -->
+          <button type="button" class="contact__card contact__card--link reveal" data-inquiry>
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <h4>Email</h4>
+            <p>ramcon.information@gmail.com</p>
+            <span class="contact__go">Send a message →</span>
+          </button>
+        </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#home" class="logo logo--light">
+          <img class="logo__mark" src="images/logo-mark-white.png" alt="Ramirez Construction logo" />
+          <span class="logo__text">Ramirez<small>Construction</small></span>
+        </a>
+        <p class="footer__about">Trusted to Build, Committed to Quality.</p>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <a href="#about">About Us</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <a href="#projects" data-show="residential">Residential</a>
+        <a href="#projects" data-show="commercial">Commercial</a>
+        <a href="#projects" data-show="renovation">Renovations</a>
+      </div>
+      <div>
+        <h5>Office</h5>
+        <p>GRR Building, Brgy. 10<br />Lipa City, Batangas</p>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> Ramirez Construction. All rights reserved.</span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- ============ PROJECT LIGHTBOX ============ -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__box">
+      <button class="modal__close" id="modalClose" aria-label="Close">✕</button>
+      <div class="modal__media"><img id="modalImg" src="" alt="" /></div>
+      <div class="modal__info">
+        <div>
+          <span class="modal__tag" id="modalType"></span>
+          <h3 id="modalTitle"></h3>
+          <p id="modalLocation"></p>
+        </div>
+        <div class="modal__nav">
+          <button id="modalPrev" aria-label="Previous project">←</button>
+          <button id="modalNext" aria-label="Next project">→</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ INQUIRY FORM (opens from Email card & calculator) ============ -->
+  <div class="inquiry" id="inquiry" aria-hidden="true">
+    <div class="inquiry__box" role="dialog" aria-labelledby="inquiryTitle">
+      <button class="inquiry__close" id="inquiryClose" aria-label="Close">✕</button>
+
+      <div class="inquiry__body" id="inquiryBody">
+        <p class="eyebrow">Send a Message</p>
+        <h3 id="inquiryTitle">Let’s talk about your project</h3>
+
+        <div class="inquiry__estimate" id="inquiryEstimate" hidden></div>
+
+        <form id="inquiryForm" novalidate>
+          <div class="field-row">
+            <label class="field"><span>Full Name *</span><input type="text" name="name" required /></label>
+            <label class="field"><span>Phone Number</span><input type="tel" name="phone" /></label>
+          </div>
+          <label class="field"><span>Email Address *</span><input type="email" name="email" required /></label>
+          <label class="field"><span>Project Location</span><input type="text" name="location" placeholder="e.g. Lipa City, Batangas" /></label>
+          <label class="field"><span>Message *</span><textarea name="message" rows="4" required placeholder="Tell us about your project..."></textarea></label>
+          <p class="inquiry__error" id="inquiryError" hidden>Please fill in your name, a valid email and a message.</p>
+          <button type="submit" class="btn btn--dark inquiry__submit">Send Message →</button>
+        </form>
+      </div>
+
+      <div class="inquiry__done" id="inquiryDone" hidden>
+        <div class="inquiry__check">✓</div>
+        <h3 id="inquiryDoneTitle">Almost done!</h3>
+        <p id="inquiryDoneText">Your email app has opened with your message. Just press <strong>Send</strong> there and we’ll get back to you soon.</p>
+        <p class="inquiry__alt">Email app didn’t open? Message us directly at<br /><a id="inquiryMail" href="#"></a></p>
+        <button type="button" class="btn btn--outline-dark" id="inquiryOk">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts: data first, then main -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

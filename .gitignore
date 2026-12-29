@@ -1,0 +1,7 @@
+# Large source video (the website uses the small versions in /videos)
+*.mov
+
+# System files
+Thumbs.db
+desktop.ini
+.DS_Store
